@@ -1,0 +1,101 @@
+.nav_main_container {
+    padding: 0px 40px;
+
+}
+.nav_main_mobile_view_container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav_link_items {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style-type: none;
+    width: 15%;
+}
+.logo_image {
+    height: 80px;
+    width: 100px;
+    width: 20%;
+}
+/* DESKTOP STYLES */
+.nav_main_desktop_view_container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav_link_items_one {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style-type: none;
+    width: 55%;
+}
+
+.logo_image1 {
+    height: 80px;
+    width: 120px;
+}
+
+.nav_manuka_question_title {
+    border: 1px solid #383838;
+    font-weight: 400;
+    font-size: 14px;
+    padding: 4px 16px;
+    border-radius: 16px;
+}
+
+.cart_value {
+    background-color: #F1B434;
+    margin-bottom: 40px;
+    padding:3px 8px;
+    border-radius: 35px;
+}
+.cart_container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cart_image {
+    height: 20px;
+    width: 20px;
+    position: relative;
+}
+
+.hamburger_menu_main_container {
+    background-color: #f1f1f1;
+    padding: 5px 20px;
+    border-radius: 10px;
+    margin-left: 150px;
+    width: 200px;
+}
+
+.hamburger_menu_list {
+    list-style-type: none;  
+    border-radius: 12px;
+    background-color: #ffff;
+    gap: 30px;
+    padding: 6px 20px;
+}
+
+.hr_line {
+    width: 100%;
+}
+/* MEDIA FOR DESKTOP VIEW */
+
+@media screen and (min-width:768px){
+    .nav_main_mobile_view_container{
+        display: none;
+    }
+    .hamburger_menu_main_container {
+        display: none;
+    }
+}
+@media screen and (max-width:767px){
+    .nav_main_desktop_view_container{
+        display: none;
+    }
+}
